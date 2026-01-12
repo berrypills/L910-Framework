@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "name": "Анна Козлова",
+    "age": 32,
+    "isActive": true,
+    "joinedAt": "2020-09-15T08:00:00Z",
+    "specialization": "Пляжный отдых",
+    "clientsCount": 245,
+    "email": "anna.koz@travel-agency.ru",
+    "languages": ["русский", "английский", "испанский"]
+  },
+  {
+    "id": 2,
+    "name": "Дмитрий Иванов",
+    "age": 29,
+    "isActive": false,
+    "joinedAt": "2022-01-20T10:00:00Z",
+    "specialization": "Горнолыжные туры",
+    "clientsCount": 180,
+    "email": "dmitry.iv@travel-agency.ru",
+    "languages": ["русский", "немецкий", "французский"]
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "destination": "Бали, Индонезия",
+    "type": "Пляжный",
+    "duration": 14,
+    "price": 125000,
+    "isAvailable": true,
+    "startedAt": "2025-02-10T09:00:00Z",
+    "includedServices": ["перелет", "отель", "завтраки", "экскурсии"]
+  },
+  {
+    "id": 2,
+    "destination": "Альпы, Франция",
+    "type": "Горнолыжный",
+    "duration": 10,
+    "price": 89000,
+    "isAvailable": false,
+    "startedAt": "2025-03-01T14:30:00Z",
+    "includedServices": ["перелет", "отель", "ски-пасс", "прокат снаряжения"]
+  }
+]
