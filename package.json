@@ -1,0 +1,10 @@
+{
+  "name": "l910-framework",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Веб-фреймворк для работы с данными в областях: электротехника, турагентство, библиотека",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
